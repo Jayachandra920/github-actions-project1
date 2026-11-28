@@ -1,5 +1,3 @@
-print("Hello DevOps Engineer!")
+print("Hello DevOps Engineer")
 
-print("Welcome to GitHub Actions")
-
-print("My first CI pipeline is running successfully")
+print(unknown_variable)
