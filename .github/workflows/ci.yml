@@ -1,0 +1,34 @@
+
+name: First-GitHub-Actions-Pipeline
+
+# Trigger workflow when code is pushed to main
+on:
+  push:
+    branches:
+      - main
+
+# Define jobs
+jobs:
+  build:
+
+    # GitHub provides an Ubuntu machine
+    runs-on: ubuntu-latest
+
+    # Execution steps
+    steps:
+
+      # Step 1: Download repository code
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      # Step 2: Verify Python
+      - name: Check Python Version
+        run: python3 --version
+
+      # Step 3: Execute application
+      - name: Run Python Application
+        run: python3 app/app.py
+
+      # Step 4: Display success message
+      - name: Pipeline Completed
+        run: echo "GitHub Actions CI Pipeline Successful"
